@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>晨間財經快報</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); min-height: 100vh; padding: 20px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        .header { text-align: center; padding: 30px 20px; background: linear-gradient(135deg, #c0392b 0%, #e74c3c 100%); border-radius: 20px; margin-bottom: 20px; box-shadow: 0 10px 40px rgba(192, 57, 43, 0.3); }
+        .header h1 { color: white; font-size: 2.5em; font-weight: 800; margin-bottom: 10px; letter-spacing: 2px; }
+        .header .slogan { color: rgba(255,255,255,0.9); font-size: 1.2em; font-weight: 500; letter-spacing: 4px; text-transform: uppercase; }
+        .date { color: rgba(255,255,255,0.8); margin-top: 15px; font-size: 1em; }
+        .section { background: white; border-radius: 15px; padding: 25px; margin-bottom: 20px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); }
+        .section h2 { color: #c0392b; font-size: 1.4em; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 3px solid #e74c3c; display: flex; align-items: center; gap: 10px; }
+        .section h2 .icon { font-size: 1.5em; }
+        .market-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 15px; }
+        .market-card { background: #f8f9fa; border-radius: 12px; padding: 15px; text-align: center; border-left: 4px solid #c0392b; }
+        .market-card .name { font-weight: 600; color: #2c3e50; font-size: 0.95em; }
+        .market-card .price { font-size: 1.4em; font-weight: 700; color: #1a1a2e; margin: 8px 0; }
+        .market-card .change { font-size: 0.9em; font-weight: 600; padding: 4px 10px; border-radius: 20px; display: inline-block; }
+        .positive { background: #d4edda; color: #155724; }
+        .negative { background: #f8d7da; color: #721c24; }
+        .neutral { background: #e2e3e5; color: #383d41; }
+        .stock-table { width: 100%; border-collapse: collapse; }
+        .stock-table th, .stock-table td { padding: 12px; text-align: left; border-bottom: 1px solid #eee; }
+        .stock-table th { background: #f8f9fa; color: #c0392b; font-weight: 600; }
+        .stock-table .code { font-weight: 600; color: #1a1a2e; }
+        .stock-table .name { color: #666; }
+        .news-item { padding: 15px; background: #f8f9fa; border-radius: 10px; margin-bottom: 12px; border-left: 4px solid #c0392b; }
+        .news-item .title { font-weight: 600; color: #1a1a2e; margin-bottom: 8px; }
+        .news-item .desc { color: #666; font-size: 0.9em; line-height: 1.5; }
+        .footer { text-align: center; padding: 20px; color: rgba(255,255,255,0.7); font-size: 0.85em; }
+        .note { background: #fff3cd; border-radius: 10px; padding: 15px; margin-top: 15px; color: #856404; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📰 晨間財經快報</h1>
+            <div class="slogan">Morning Watch</div>
+            <div class="date">2026 年 12 月 4 日（星期五）｜ 行情資料截至 2026/12/03 收盤</div>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">🇺🇸</span> 美股動向</h2>
+            <div class="market-grid">
+                <div class="market-card"><div class="name">SPY · SPDR S&P 500 ETF</div><div class="price">$739.18</div><div class="change positive">▲ +0.32 (+0.04%)</div></div>
+<div class="market-card"><div class="name">QQQ · Invesco QQQ (那斯達克100)</div><div class="price">$672.16</div><div class="change positive">▲ +5.90 (+0.89%)</div></div>
+<div class="market-card"><div class="name">XOM · 埃克森美孚</div><div class="price">$161.37</div><div class="change negative">▼ -1.69 (-1.04%)</div></div>
+<div class="market-card"><div class="name">TSM · 台積電 ADR</div><div class="price">$376.05</div><div class="change positive">▲ +5.44 (+1.47%)</div></div>
+<div class="market-card"><div class="name">MU · 美光科技</div><div class="price">$761.10</div><div class="change positive">▲ +41.59 (+5.78%)</div></div>
+<div class="market-card"><div class="name">AAPL · 蘋果</div><div class="price">$346.85</div><div class="change negative">▼ -4.10 (-1.17%)</div></div>
+<div class="market-card"><div class="name">NVDA · 輝達</div><div class="price">$150.57</div><div class="change negative">▼ -1.15 (-0.76%)</div></div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">🇹🇼</span> 台股加權指數</h2>
+            <div class="market-card" style="max-width: 300px; margin: 0 auto;">
+                <div class="name">發行量加權股價指數</div>
+                <div class="price">42,043.09</div>
+                <div class="change positive">▲ +791.08 (+1.92%)</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">🏢</span> 上市個股</h2>
+            <table class="stock-table">
+                <thead>
+                    <tr>
+                        <th>代號</th>
+                        <th>名稱</th>
+                        <th>收盤價</th>
+                        <th>漲跌幅</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="code">2330</td><td class="name">台積電</td><td>2,315.00</td><td><span class="change positive">▲ +5.00 (+0.22%)</span></td><td>25,137,280</td></tr>
+<tr><td class="code">6505</td><td class="name">台塑化</td><td>90.10</td><td><span class="change positive">▲ +4.40 (+5.13%)</span></td><td>7,992,182</td></tr>
+<tr><td class="code">1301</td><td class="name">台塑</td><td>63.00</td><td><span class="change positive">▲ +1.60 (+2.61%)</span></td><td>14,372,526</td></tr>
+<tr><td class="code">2603</td><td class="name">長榮</td><td>269.50</td><td><span class="change positive">▲ +13.50 (+5.27%)</span></td><td>17,803,438</td></tr>
+<tr><td class="code">3711</td><td class="name">日月光投控</td><td>588.00</td><td><span class="change positive">▲ +24.00 (+4.26%)</span></td><td>15,957,936</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">📈</span> 上櫃個股</h2>
+            <table class="stock-table">
+                <thead>
+                    <tr>
+                        <th>代號</th>
+                        <th>名稱</th>
+                        <th>收盤價</th>
+                        <th>漲跌幅</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td class="code">3105</td><td class="name">穩懋</td><td>612.00</td><td><span class="change positive">▲ +48.00 (+8.51%)</span></td><td>54,484,030</td></tr>
+<tr><td class="code">3491</td><td class="name">昇達科</td><td>1,795.00</td><td><span class="change positive">▲ +160.00 (+9.79%)</span></td><td>4,207,093</td></tr>
+<tr><td class="code">8299</td><td class="name">群聯</td><td>1,835.00</td><td><span class="change positive">▲ +65.00 (+3.67%)</span></td><td>2,308,085</td></tr>
+<tr><td class="code">4971</td><td class="name">IET-KY</td><td>348.00</td><td><span class="change positive">▲ +21.00 (+6.42%)</span></td><td>1,548,645</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+
+        <div class="section">
+            <h2><span class="icon">🏦</span> 法人動向（上市，TWSE 官方 T86／BFI82U）</h2>
+            <table class="stock-table">
+                <thead><tr><th>代號</th><th>名稱</th><th>外資買賣超(股)</th><th>投信買賣超(股)</th><th>自營商(股)</th><th>三大法人合計(股)</th></tr></thead>
+                <tbody>
+                    <tr><td class="code">2330</td><td class="name">台積電</td><td>-655,827</td><td>-444,234</td><td>+58,750</td><td style="color:#721c24;font-weight:600;">-1,041,311</td></tr>
+                    <tr><td class="code">6505</td><td class="name">台塑化</td><td>+3,750,124</td><td>+5,000</td><td>+16,872</td><td style="color:#155724;font-weight:600;">+3,771,996</td></tr>
+                    <tr><td class="code">1301</td><td class="name">台塑</td><td>+3,586,699</td><td>+185,000</td><td>+231,044</td><td style="color:#155724;font-weight:600;">+4,002,743</td></tr>
+                    <tr><td class="code">2603</td><td class="name">長榮</td><td>+9,420,651</td><td>+86,000</td><td>+134,383</td><td style="color:#155724;font-weight:600;">+9,641,034</td></tr>
+                    <tr><td class="code">3711</td><td class="name">日月光投控</td><td>+1,628,990</td><td>+1,616,000</td><td>+283,235</td><td style="color:#155724;font-weight:600;">+3,528,225</td></tr>
+                </tbody>
+            </table>
+            <div class="note">
+                <strong>全市場三大法人（2026/12/3，單位：新台幣元）：</strong>外資及陸資買賣超 <strong style="color:#155724;">+343.77 億</strong>（買進 3,096.72 億／賣出 2,752.95 億）、投信 <strong style="color:#155724;">+92.32 億</strong>、自營商自行 <strong style="color:#155724;">+42.22 億</strong>、自營商避險 <strong style="color:#155724;">+30.08 億</strong>，<strong>合計買超 508.39 億元</strong>。
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">🌐</span> 國際財經焦點</h2>
+            <div class="news-item"><div class="title">英特爾與美國參議院銀行委員會質詢成焦點</div><div class="desc">輝達執行長黃仁勳 12/3 赴國會作證，就出口管制與晶片是否流向中國接受議員質詢，強調從未刻意轉移技術。NVDA 盤中一度重挫 3.7% 後翻紅，終場收 150.57 美元（-0.76%）。</div></div>
+<div class="news-item"><div class="title">美股三大指數收盤互有漲跌</div><div class="desc">12/3 道瓊工業指數收 51,156.87 點（-0.20%）、S&P 500 收 7,405.98 點（+0.06%）、那斯達克指數收 24,773.02 點（+0.34%）。資金部分由輝達轉向其他半導體，MU 大漲 5.78%。</div></div>
+<div class="news-item"><div class="title">NSA 量子運算警告引爆資安股狂飆</div><div class="desc">美國國家安全局 (NSA) 發出量子運算可能破解現有加密技術的警告，Cloudflare 單日大漲 17.2%、Palo Alto Networks 漲 17.1%、IBM 漲 7.4%；Anthropic 漲 7.6%，因其 AI 模型已找出新的理論性數學破解方法。</div></div>
+<div class="news-item"><div class="title">比特幣重挫觸及兩年低點</div><div class="desc">受量子運算與加密安全疑慮影響，比特幣單日大跌約 13%，創兩年新低，加劇市場避險情緒。</div></div>
+<div class="news-item"><div class="title">美股將啟動 23 小時交易</div><div class="desc">彭博報導，紐約證券交易所 (NYSE)、Nasdaq 等機構自週日起推動盤後與夜間交易時段；亞洲投資人正積極布局以填補交易時段落差。</div></div>
+<div class="news-item"><div class="title">11 月非農就業報告今日（12/4）公布</div><div class="desc">市場預估非農新增 86,000 人（前值 165,000）、失業率持平 4.1%。CME FedWatch 顯示升息 50 基點機率僅約 8.5%，但連續兩次 25 基點機率偏高。</div></div>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">📰</span> 台股新聞</h2>
+            <div class="news-item"><div class="title">台股強彈 791.08 點，收復 42,000 點大關</div><div class="desc">加權指數 12/3 收 42,043.09 點，+791.08 點（+1.92%），成交金額 7,592.35 億元。開低探至 41,034.21 點後由電子族群領軍翻紅；台達電 (2308) 亮燈漲停收 1,235 元、單檔貢獻約 87 點指數，台光電 (2383) 亦漲停，帶動 CCL 族群台光電、聯茂 (6213)、台燿 (6274) 三雄同步漲停。</div></div>
+<div class="news-item"><div class="title">三大法人同步轉買，合計買超 526.47 億元</div><div class="desc">證交所盤後資料：外資及陸資（不含外資自營商）買超 363.21 億元、投信買超 90.96 億元（已連 8 買）、自營商買超 72.30 億元（自行 42.22 億 + 避險 30.08 億）。外資期貨未平倉淨空單 106,688 口，單日回補 1,387 口。</div></div>
+<div class="news-item"><div class="title">台積電價漲量縮，外資小額提款</div><div class="desc">台積電 (2330) 收 2,315 元（+5 元），自 11/27 的 2,145 元起連續呈現價漲量縮。外資當日賣超 655 張（-65.58 萬股）、三大法人合計賣超 104.13 張；鴻海 (2317) 收 228 元、聯發科 (2454) 收 3,995 元。</div></div>
+<div class="news-item"><div class="title">金融與水泥為當日唯二下跌類股</div><div class="desc">電子股指數上漲 2.04%，占大盤成交比重 74.02%；金融股指數下跌 0.57%（占 4.51%）。外資買超集中於國泰金 (2882)、友達 (2454)、宏碁 (2353)、長榮 (2603)；外資期貨當日轉為多單 493 口。新台幣兌美元以 32.946 元收，升值 4.5 分。</div></div>
+<div class="news-item"><div class="title">摩根士丹利上調高階零組件評等，CCL 族群成資金焦點</div><div class="desc">大摩最新報告全面翻多高階零組件，給予台光電 (2383)「優於大盤」評等並大幅上調目標價至 8,800 元，帶動整條 CCL 供應鏈比價效應。</div></div>
+        </div>
+
+
+        <div class="section">
+            <h2><span class="icon">🔍</span> 尚未起漲潛力股</h2>
+            <div class="note">
+                <strong>資料不足，暫不列出。</strong><br>
+                理由：本次資料收集僅涵蓋 TWSE／TPEx 官方收盤行情與美股 ETF／個股收盤價，未取得具體之「起漲突破條件」可客觀驗證之技術面資料（如成交量能變化、均線突破、籌碼面連續性等），亦無可查證之公開法人報告佐證。為避免捏造標的，本區塊不列出任何個股。
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><span class="icon">⚠️</span> 重要提醒</h2>
+            <div class="note">
+                <strong>資料來源：</strong>本報所有數據來自公開資訊（TWSE OpenAPI：MI_INDEX／STOCK_DAY_ALL／T86／BFI82U、TPEx OpenAPI、yfinance），僅供參考不構成投資建議。投資前請自行評估風險。
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>財經蛛 Morning Report • 每日 08:30 自動產出</p>
+        </div>
+    </div>
+</body>
+</html>
